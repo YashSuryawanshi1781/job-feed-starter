@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:5000/jobs";
+const API_URL = "https://job-feed-starter-ow40.onrender.com/jobs";
 function App() {
   const [jobs, setJobs] = useState([]);
   const [city, setCity] = useState("All Cities");
